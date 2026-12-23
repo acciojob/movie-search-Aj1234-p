@@ -24,7 +24,7 @@ function App(){
         <button onClick={handleClick}>Search</button>
        </div>
        <div className="movie-content">
-        {movieData==undefined && <p>Invalid movie name. Please try again.</p>}
+        {movieData==undefined && <p className="error">Invalid movie name. Please try again.</p>}
         {movieData!==undefined && movieData.length>0 && 
           movieData.map((movie,idx)=>(
              <Movie key={idx} movie={movie}/>
