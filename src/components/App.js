@@ -1,7 +1,7 @@
 import { useState } from "react";
 import Movie from './Movie';
 import '../styles/App.css';
-const KEY = `db6bf04c`;
+const KEY = `99eb9fd1`;
 
 function App(){
   const [query,setQuery] = useState("");
@@ -24,7 +24,7 @@ function App(){
         <button onClick={handleClick}>Search</button>
        </div>
        <div className="movie-content">
-        {movieData==undefined && <p>Invalid movie name please try again later.</p>}
+        {movieData==undefined && <p>Invalid movie name. Please try again.</p>}
         {movieData!==undefined && movieData.length>0 && 
           movieData.map((movie,idx)=>(
              <Movie key={idx} movie={movie}/>
